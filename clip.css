@@ -1,0 +1,589 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.firstsection {
+    background-image: url(./images/bg-header-desktop.png);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;  
+}
+
+.History{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 5%;
+    gap: 15px;
+}
+.History img{
+    height:  5vh
+}
+.History h2{
+    font-size: 30px;
+    font-weight: bolder;
+}
+.History p{
+    width: 33%;
+}
+
+.Download{
+    display: flex;
+    gap: 10px;
+}
+
+.Download1 {
+     border: none;
+     border-radius: 20px;
+     width: 15vw;
+     padding: 2%;
+     background-color: hsl(171, 66%, 44%);
+}
+
+.Download2 {
+     border: none;
+     border-radius: 20px;
+     width: 15vw;
+     padding: 2%;
+     background-color:  hsl(233, 100%, 69%);
+}
+
+.Keep {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 5%;
+    gap: 15px;
+}
+
+.computer {
+    display: flex;
+    gap: 3%;
+    align-items: center;
+}
+
+.computer img {
+    height: 60vh;
+}
+
+.Search {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: start;
+}
+
+.Quick p{
+    width: 55%;
+}
+
+.Quick h3 {
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.iCloud h3 {
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.Complete h3 {
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.Quick, .iCloud, .Complete{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-align: start;
+}
+
+.Keep p {
+    width: 55%;
+}
+
+.Complete p {
+    width: 58%;
+
+}
+
+.iCloud p{
+    width: 58%;
+}
+
+.Access {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.Clipboard {
+     display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.Clipboard p{
+    width: 58%;
+}
+
+.mark img{
+    height: 60vh;
+}
+
+.supercharge {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.tripleicon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.blacklist {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.blacklist h2 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.blacklist p {
+    width: 58%;
+}
+
+.blacklist img {
+    height: 3vh;
+}
+
+.snippet {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.snippet h2 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.snippet p {
+      width: 70%;
+}
+
+.snippet img {
+    height: 3vh;
+}
+
+.sneak {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.sneak h2 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.sneak p {
+      width: 70%;
+}
+
+.sneak img {
+    height: 3vh;
+}
+
+.last {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 3pc;
+}
+
+.companies{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3pc;
+    padding: 7%
+}
+
+.companies img {
+    height: 3vh;
+}
+
+.closing {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 5%;
+    gap: 15px;
+}
+
+.closing h2 {
+    font-size: 30px;
+    font-weight: bolder;
+}
+
+.closing p {
+    width: 48vw;
+}
+.Download{
+    display: flex;
+    gap: 10px;
+}
+
+.Download1 {
+     border: none;
+     border-radius: 20px;
+     width: 15vw;
+     padding: 2%;
+     background-color: hsl(171, 66%, 44%);
+     color: white;
+}
+
+.Download2 {
+     border: none;
+     border-radius: 20px;
+     width: 15vw;
+     padding: 2%;
+     background-color:  hsl(233, 100%, 69%);
+     color: white;
+}
+
+.Layer {
+   display: flex;
+   justify-content:space-around
+}
+
+.FAQ, .Policy {
+    display: flex;
+    flex-direction: column;
+    gap: 10px
+}
+
+.FAQ p {
+    display: flex;
+    gap:10px
+}
+
+.Policy p {
+    display: flex;
+}
+
+.Logogo img {
+    height: 5vh;
+}
+
+.Guide p{
+    display: flex;
+}
+
+.Images img{
+height: 2vh;
+gap:2px
+}
+
+
+
+
+@media screen and (max-width: 950px){
+
+    .Download1 {
+        border-radius: 20px;
+        width: 32vw;
+        padding: 2%;
+        background-color: hsl(171, 66%, 44%);
+   }
+    
+
+   .Download2 {
+    border: none;
+    border-radius: 20px;
+    width: 35vw;
+    padding: 2%;
+    background-color:  hsl(233, 100%, 69%);
+}
+
+.History p{
+    width: 70%;
+    font-size: 14px;
+}
+
+.History h2{
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.item{
+    width: 60pc;
+    font-size: 11px;
+}
+
+
+.computer img {
+    height: 25vh;
+}
+
+.Quick, .iCloud, .Complete{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-align: start;
+}
+.Quick p{
+    width: 2%;
+}
+
+.Complete p {
+    width: 58%;
+
+}
+
+.iCloud p{
+    width: 80%;
+}
+
+
+.mark img{
+    height: 28vh;
+}
+
+
+.blacklist {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10x;
+}
+
+.blacklist h2 {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.blacklist p {
+    width: 70%;
+}
+
+.blacklist img {
+    height: 4vh;
+}
+
+.snippet {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.snippet h2 {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.snippet img {
+    height: 3vh;
+}
+
+.tripleicon {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.sneak h2 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.sneak p {
+      width: 70%;
+}
+
+.sneak img {
+    height: 3vh;
+}
+
+.companies {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.companies img {
+    height: 3vh;
+}
+
+.Clipboard {
+   display: flex;
+   flex-direction: column;
+   gap: 15px;
+   align-items: center;
+}
+
+.Clipboard p{
+   width: 80%;
+}
+
+.closing {
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 5%;
+    gap: 15px;
+}
+
+.closing h2 {
+    font-size: 25px;
+}
+
+.closing p{
+    width: 90%;
+}
+
+.last {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.Layer {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   gap: 10px;
+}
+
+.FAQ, .Policy {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.FAQ p {
+    display: flex;
+    gap:10px;
+}
+
+.Policy p {
+    display: flex;
+}
+
+.Logogo img {
+    height: 2.5vh;
+}
+
+.Guide p{
+    display: flex;
+    flex-direction: column;
+}
+
+.Images img{
+    height: 2vh;
+    gap: 4px;
+}
+
+
+
+.computer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.computer img {
+    height: 30vh;
+}
+
+.Search {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: start;
+}
+
+.Quick p{
+    width: 58%;
+    font-size: 13px;
+    text-align: center;
+}
+
+
+.Quick, .iCloud, .Complete{
+    width: 100%;
+    max-width: 340px;
+    align-items: center;
+}
+
+.Keep p {
+    width: 55%;
+}
+
+.Complete p {
+    width: 58%;
+    font-size: 13px;
+    text-align: center;
+
+}
+
+.iCloud p{
+    width: 58%;
+    font-size: 13px;
+    text-align: center;
+}
+
+.lower {
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+
+}
+
